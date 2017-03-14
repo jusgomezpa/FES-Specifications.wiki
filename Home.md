@@ -43,7 +43,6 @@ Los siguientes son los actuadores utilizados en nuestro módulo
 
 1. Módulo GSM: SIM800L con antena metálica 
 
-
 <img src="http://www.antury.net/24-thickbox_default/modulo-gsm-gprs-sim800l.jpg" width="320">
 
 Este módulo es el encargado de enviar el mensaje de texto (SMS) al celular del usuario.
@@ -67,6 +66,11 @@ Este módulo es el encargado de enviar el mensaje de texto (SMS) al celular del 
 * Soporta Reloj en tiempo real (RTC)
 * Velocidades de transmisión serial desde 1200bps hasta 115200bps
 
+2. Filtro cascada: 
+
+<img src="http://i.ebayimg.com/00/s/MTAwNVgxMDA1/z/xGEAAOSwQTVV-QgO/$_1.JPG" width="320">
+
+
 #### Sensores
 
 Los siguientes son los sensores utilizados en nuestro módulo:
@@ -80,7 +84,7 @@ Los siguientes son los sensores utilizados en nuestro módulo:
 * **Voltaje de alimentación: 3.0V to 5.5V**
 * **Rango de temperatura: -55°C a +125°C**
 * Temperatura de almacenamiento: -55°C a +125°C
-* Precisión:  -10°C a +85°C: ±0.5°C.
+* **Precisión: -10°C a +85°C: ±0.5°C.**
 * Cables de salida: Rojo (VCC), Azul (DATA), Negro (GND)
 * A prueba de agua
 * **Protocolo de comunicación: Onewire**
