@@ -70,14 +70,21 @@ Este módulo es el encargado de enviar el mensaje de texto (SMS) al celular del 
 
 <img src="http://i.ebayimg.com/00/s/MTAwNVgxMDA1/z/xGEAAOSwQTVV-QgO/$_1.JPG" width="320">
 
-Modelo: Sunsun JP-032F
-Voltaje:120V~
-Frecuencia: 60Hz
-Potencia: 5W
-Salida: 0,6 m / 23.7inch
-Flujo máximo: 350l/h
-Tamaño (aprox.): Largo: 40mm, ancho: 41mm, alto: 120mm
+* Modelo: Sunsun JP-032F
+* _**Voltaje:120V~**_
+* _**Frecuencia: 60Hz**_
+* **Potencia: 5W**
+* Salida: 0,6 m / 23.7inch
+* Flujo máximo: 350l/h
+* Tamaño (aprox.): Largo: 40mm, ancho: 41mm, alto: 120mm
 
+3. Ventilador
+
+Pendiente de especificaciones
+
+4. Resistencia
+
+Pendiente de especificaciones
 
 #### Sensores
 
