@@ -31,8 +31,15 @@ La explicación es que siempre se tiene al sistema preguntando si tiene flujo de
 
 
 ### Arquitectura del sistema
-### Diagrama de bloques
-### LM32 y periféricos
+
+### Mapas de memoria
+
+
+<img src="http://imgbox.com/xjBn1Ahe">
+
+<img src="http://imgbox.com/RBOog5NU">
+
+
 ### Componentes utilizados
 
 Para el desarrollo del módulo de emergencia, se requiere el uso de accesorios encargados de algunas funciones específicas.
@@ -78,13 +85,6 @@ Este módulo es el encargado de enviar el mensaje de texto (SMS) al celular del 
 * Flujo máximo: 350l/h
 * Tamaño (aprox.): Largo: 40mm, ancho: 41mm, alto: 120mm
 
-3. Ventilador
-
-Pendiente de especificaciones
-
-4. Resistencia
-
-Pendiente de especificaciones
 
 #### Sensores
 
