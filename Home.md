@@ -2,11 +2,11 @@
 ***
 ## Especificaciones
 
-### *Arquitectura del sistema
-### * Diagrama del sistema
-### * Diagrama de bloques
-### * LM32 y periféricos
-### * Componentes utilizados
+* ### Arquitectura del sistema
+* ### Diagrama del sistema
+* ### Diagrama de bloques
+* ### LM32 y periféricos
+* ### Componentes utilizados
 Para el desarrollo del módulo de emergencia, se requiere el uso de módulos encargados de algunas funciones específicas. Entre ellos se tienen: 
 
 1. Módulo GSM: SIM800L con antena metálica
