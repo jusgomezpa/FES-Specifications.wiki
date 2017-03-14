@@ -68,7 +68,7 @@ Este es el encargado de enviar el mensaje de texto (SMS) al celular de la person
 
 Los siguientes son los sensores utilizados en nuestro módulo
 
-### * Referencias
+### Referencias
 
 
 
