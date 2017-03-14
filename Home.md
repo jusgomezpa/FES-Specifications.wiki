@@ -41,9 +41,12 @@ Para el desarrollo del módulo de emergencia, se requiere el uso de accesorios e
 
 Los siguientes son los actuadores utilizados en nuestro módulo
 
-1. Módulo GSM: SIM800L con antena metálica
+1. Módulo GSM: SIM800L con antena metálica 
 
-Este es el encargado de enviar el mensaje de texto (SMS) al celular de la persona
+
+<img src="http://www.antury.net/24-thickbox_default/modulo-gsm-gprs-sim800l.jpg" width="320">
+
+Este módulo es el encargado de enviar el mensaje de texto (SMS) al celular del usuario.
 
 * **Voltaje de Operación: 3.4V ~ 4.4V**
 * **Consumo de corriente (sleep): 0.7 mA**
@@ -66,7 +69,12 @@ Este es el encargado de enviar el mensaje de texto (SMS) al celular de la person
 
 #### Sensores
 
-Los siguientes son los sensores utilizados en nuestro módulo
+Los siguientes son los sensores utilizados en nuestro módulo:
+
+1. Sensor de temperatura: DS18B20 
+
+<img src="https://electronilab.co/wp-content/uploads/2015/04/ds18b20-waterproof.jpg" width="320">
+
 
 ### Referencias
 
