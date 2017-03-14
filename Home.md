@@ -35,7 +35,7 @@ La explicación es que siempre se tiene al sistema preguntando si tiene flujo de
 ### Mapas de memoria
 
 
-<img src="http://4.1m.yt/78N_Zin.png">
+<img src="http://3.1m.yt/e8i0Sav.png">
 
 <img src="http://4.1m.yt/6GMmEIK.png">
 
