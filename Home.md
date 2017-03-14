@@ -75,6 +75,16 @@ Los siguientes son los sensores utilizados en nuestro módulo:
 
 <img src="https://electronilab.co/wp-content/uploads/2015/04/ds18b20-waterproof.jpg" width="320">
 
+* **Longitud de cable : 1m**
+* Punta de puerba de acero inoxdable: 6*30mm
+* **Voltaje de alimentación: 3.0V to 5.5V**
+* **Rango de temperatura: -55°C a +125°C**
+* Temperatura de almacenamiento: -55°C a +125°C
+* Precisión:  -10°C a +85°C: ±0.5°C.
+* Cables de salida: Rojo (VCC), Azul (DATA), Negro (GND)
+* A prueba de agua
+* **Protocolo de comunicación: Onewire**
+
 
 ### Referencias
 
