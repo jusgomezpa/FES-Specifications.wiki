@@ -4,9 +4,9 @@
 
 El diagrama de flujo que describe el comportamiento general del sistema es:
 ![](http://3.1m.yt/bHglFlg.png)
-Como se puede ver en el diagrama general del funcionamiento de todo el sistema, el sistema siempre se está preguntando si el sistema tiene flujo eléctrico por parte de la red eléctrica, en caso de que no haya energía se activa el módulo de emergencia.
+Como se puede ver en el diagrama general del funcionamiento de todo el sistema, este siempre está preguntando si hay flujo eléctrico por parte de la red eléctrica, en caso de que no haya energía se activa el módulo de emergencia.
 
-Por otra parte también tenemos que los módulos que se activan de acuerdo a cada modo de operación se muestran en la siguiente tabla
+Por otra parte también tenemos que los módulos que se activan de acuerdo a cada modo de operación, lo anterior se muestra en la siguiente tabla
 ![](http://3.1m.yt/Sko4qQ.png)
 
 En la que la X indica que ese módulo/funcionalidad se activa en ese caso. Como se puede observar la funcionalidad del control de la temperatura debe estar activa en cualquiera de los módulos pues una parte vital del ambiente de los peces.
