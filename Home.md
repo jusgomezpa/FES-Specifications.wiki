@@ -100,7 +100,7 @@ Los siguientes son los sensores utilizados en nuestro módulo:
 * **Rango de temperatura: -55°C a +125°C**
 * Temperatura de almacenamiento: -55°C a +125°C
 * **Precisión: -10°C a +85°C: ±0.5°C.**
-* Cables de salida: Rojo (VCC), Azul (DATA), Negro (GND)
+* Cables de salida: Rojo (VCC), Blanco (DATA), Negro (GND)
 * A prueba de agua
 * **Protocolo de comunicación: Onewire**
 
