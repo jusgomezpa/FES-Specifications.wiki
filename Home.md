@@ -10,16 +10,40 @@ Por otra parte también tenemos que los módulos que se activan de acuerdo a cad
 ![](http://3.1m.yt/Sko4qQ.png)
 
 En la que la X indica que ese módulo/funcionalidad se activa en ese caso. Como se puede observar la funcionalidad del control de la temperatura debe estar activa en cualquiera de los módulos pues una parte vital del ambiente de los peces.
-También se puede detallar que en cuando está en modo “Emergencia” se activa “Temperatura” que se refiere al control de la temperatura, además se activa “Comunicación” que se refiere a que en este modo se envían mensajes de texto (SMS) al celular del dueño de la pecera. Y además se tiene la funcionalidad “Filtro químico” esto significa que se activa un filtro de reserva, más pequeño que el que funciona cuando está en modo normal y cuando quede poca batería de reserva se activa un filtro químico, como ultima opcion.
+También se puede detallar que en cuando está en modo “Emergencia” se activa “Temperatura” que se refiere al control de la temperatura, además se activa “Comunicación” que se refiere a que en este modo se envían mensajes de texto (SMS) al celular del dueño de la pecera. Y además se tiene la funcionalidad “Filtro químico” esto significa que se activa un filtro de reserva, más pequeño que el que funciona cuando está en modo normal y cuando quede poca batería de reserva se activa un filtro químico, como ultima opcion para mantener un adecuado ambiente para los peces.
+
+### Diagrama del flujo del sistema
+#### Temperatura
+
+Para la sección de temperatura se tiene el siguiente diagrama de flujo
+
+![](http://3.1m.yt/nT534gf.png)
+
+En el que se tiene que primero se sensa la temperatura luego esta se revisa si está dentro del rango de temperatura configurado por el usuario o rango por defecto, luego si la temperatura está muy caliente por fuera del rango se activa la refrigeración y si por el contrario se encuentra muy fría se activa el calentador. Después del proceso de regulación de la temperatura o cuando esta no es necesario regular se envía la temperatura al procesador.
+
+#### Módulo de emergencia
+
+El diagrama de flujo que describe al módulo de emergencia es el siguiente
+
+![](http://3.1m.yt/Blz-v4N.png)
+
+La explicación es que siempre se tiene al sistema preguntando si tiene flujo de energía por parte de la red, en caso de que si tenga, el sistema hace lo que está haciendo y se mantiene preguntándose en todo momento si hay energía. En caso de que se vaya la energía, se activa el módulo de emergencia, está actuando como una interrupción y este tiene las funciones de encender la batería de reserva, activar un filtro más pequeño que el que actúa en situación normal y enviar un mensaje de texto de celular al dueño una única vez. Además, en caso de que quede poca batería se activa un filtro químico.
+
 
 ### Arquitectura del sistema
-### Diagrama del sistema
 ### Diagrama de bloques
 ### LM32 y periféricos
 ### Componentes utilizados
-Para el desarrollo del módulo de emergencia, se requiere el uso de módulos encargados de algunas funciones específicas. Entre ellos se tienen: 
+
+Para el desarrollo del módulo de emergencia, se requiere el uso de accesorios encargados de algunas funciones específicas.
+
+#### Actuadores
+
+Los siguientes son los actuadores utilizados en nuestro módulo
 
 1. Módulo GSM: SIM800L con antena metálica
+
+Este es el encargado de enviar el mensaje de texto (SMS) al celular de la persona
 
 * **Voltaje de Operación: 3.4V ~ 4.4V**
 * **Consumo de corriente (sleep): 0.7 mA**
@@ -40,6 +64,9 @@ Para el desarrollo del módulo de emergencia, se requiere el uso de módulos enc
 * Soporta Reloj en tiempo real (RTC)
 * Velocidades de transmisión serial desde 1200bps hasta 115200bps
 
+#### Sensores
+
+Los siguientes son los sensores utilizados en nuestro módulo
 
 ### * Referencias
 
